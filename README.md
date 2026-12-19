@@ -1,6 +1,6 @@
 # Awesome-Embedded-Accounting-API
 
-# Top Embedded Accounting API Ecosystem
+## Top Embedded Accounting API Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Accounting Data Connectivity, Universal APIs & Self-Hosted Ledger Engines*  
