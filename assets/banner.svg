@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320" role="img" aria-label="Awesome Embedded Accounting API Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1021"/>
+      <stop offset="50%" stop-color="#141b38"/>
+      <stop offset="100%" stop-color="#0f2942"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Background Orbs -->
+  <circle cx="220" cy="90" r="150" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;270;220" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="90;120;90" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="230" r="170" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;930;980" dur="11s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="230;190;230" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Ledger Flow Lines (Background) -->
+  <g stroke="url(#accentGrad)" stroke-width="2" fill="none" opacity="0.35">
+    <path d="M 60 270 Q 300 220 600 265 T 1140 250" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-32" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 55 Q 350 95 650 50 T 1140 70" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="32" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Ledger Nodes -->
+  <g fill="#38bdf8" opacity="0.6">
+    <circle cx="150" cy="252" r="4">
+      <animate attributeName="r" values="3;6;3" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="600" cy="265" r="4" fill="#818cf8">
+      <animate attributeName="r" values="4;7;4" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1050" cy="254" r="4" fill="#34d399">
+      <animate attributeName="r" values="3;6;3" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top) -->
+  <g text-anchor="middle" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="135" font-size="44" font-weight="800" fill="#ffffff" letter-spacing="0.5">
+      Awesome Embedded Accounting API
+    </text>
+    <rect x="420" y="155" width="360" height="4" rx="2" fill="url(#accentGrad)"/>
+    <text x="600" y="198" font-size="20" font-weight="500" fill="#cbd5e1">
+      Curated SaaS Platforms, Universal APIs &amp; Open-Source Ledger Engines
+    </text>
+    <text x="600" y="230" font-size="14" font-weight="400" fill="#94a3b8">
+      Double-Entry Bookkeeping • Financial Data Connectivity • MCP &amp; Self-Hosted Ledgers
+    </text>
+  </g>
+</svg>
